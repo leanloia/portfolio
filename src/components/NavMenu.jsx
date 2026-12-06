@@ -125,7 +125,7 @@ export default function NavMenu() {
         <li>
           <NavLink
             to="/"
-            exact
+            end
             onClick={() => setShowNav(!showNav)}
             role="button"
             onKeyDown={() => setShowNav(!showNav)}
