@@ -1,13 +1,12 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import SwiperCore, { Navigation } from 'swiper';
+import { Navigation } from 'swiper/modules';
 import styled from 'styled-components';
 import SectionTitle from './SectionTitle';
 import projects from '../assets/data/projects';
 import ProjectItem from './ProjectItem';
-import 'swiper/swiper-bundle.min.css';
-
-SwiperCore.use([Navigation]);
+import 'swiper/css';
+import 'swiper/css/navigation';
 
 const ProjectSectionStyle = styled.div`
   padding: 10rem 0;
@@ -17,7 +16,7 @@ const ProjectSectionStyle = styled.div`
     margin-top: 5rem;
   }
 
-  .swiper-container {
+  .swiper {
     padding-top: 8rem;
     max-width: 100%;
   }
@@ -68,6 +67,7 @@ export default function ProjectSection() {
         />
         <div className="projects__allItems">
           <Swiper
+            modules={[Navigation]}
             spaceBetween={30}
             slidesPerView={1}
             navigation

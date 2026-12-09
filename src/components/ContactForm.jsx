@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import emailjs from 'emailjs-com';
+import emailjs from '@emailjs/browser';
 
 const FormStyles = styled.div`
   width: 100%;
@@ -55,7 +55,7 @@ export default function ContactForm() {
         'service_xmyb0yp',
         'template_vo3gqsi',
         e.target,
-        'user_iGNYrHdtYob2VLo4MLE7z'
+        { publicKey: 'user_iGNYrHdtYob2VLo4MLE7z' }
       )
       .then(
         (result) => {
